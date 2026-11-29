@@ -1,7 +1,7 @@
 {
   "vocab_size": 26615,
   "algorithm": "BPE",
-  "created_at": "2026-11-28 09:45:51",
+  "created_at": "2026-11-29 09:48:19",
   "special_tokens": [
     "<PAD>",
     "<SOS>",
@@ -11,8 +11,8 @@
   ],
   "vocabulary_size": 26615,
   "sample_files": 10,
-  "total_tokens_sampled": 353234,
-  "total_chars_sampled": 2096824,
+  "total_tokens_sampled": 353312,
+  "total_chars_sampled": 2097499,
   "avg_chars_per_token": 5.94,
   "compression_ratio": 5.94
 }
