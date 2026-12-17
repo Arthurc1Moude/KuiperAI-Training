@@ -1,12 +1,12 @@
 # Vocabulary Training Report
 
-**Generated:** 2026-12-16 13:10:17
+**Generated:** 2026-12-17 08:01:38
 
 ## Vocabulary Information
 
-- **Size:** 26,614 tokens
+- **Size:** 26,615 tokens
 - **Algorithm:** BPE
-- **Created:** 2026-12-16 13:10:17
+- **Created:** 2026-12-17 08:01:38
 - **File:** `vocab_bpe_80k.json`
 
 ## Special Tokens
@@ -23,7 +23,7 @@
 
 | Model | Vocabulary Size |
 |-------|----------------|
-| **KuiperAI (This)** | **26,614** |
+| **KuiperAI (This)** | **26,615** |
 | GPT-2 | 50,257 |
 | GPT-3 | 50,257 |
 | BERT | 30,522 |

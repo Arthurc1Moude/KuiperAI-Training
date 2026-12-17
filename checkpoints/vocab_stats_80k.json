@@ -1,7 +1,7 @@
 {
-  "vocab_size": 26614,
+  "vocab_size": 26615,
   "algorithm": "BPE",
-  "created_at": "2026-12-16 13:10:17",
+  "created_at": "2026-12-17 08:01:38",
   "special_tokens": [
     "<PAD>",
     "<SOS>",
@@ -9,10 +9,10 @@
     "<UNK>",
     "<MASK>"
   ],
-  "vocabulary_size": 26614,
+  "vocabulary_size": 26615,
   "sample_files": 10,
-  "total_tokens_sampled": 353267,
-  "total_chars_sampled": 2096523,
-  "avg_chars_per_token": 5.93,
-  "compression_ratio": 5.93
+  "total_tokens_sampled": 353367,
+  "total_chars_sampled": 2097436,
+  "avg_chars_per_token": 5.94,
+  "compression_ratio": 5.94
 }
