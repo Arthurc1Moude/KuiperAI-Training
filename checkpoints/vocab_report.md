@@ -1,12 +1,12 @@
 # Vocabulary Training Report
 
-**Generated:** 2026-12-28 09:18:48
+**Generated:** 2026-12-29 09:04:24
 
 ## Vocabulary Information
 
 - **Size:** 26,616 tokens
 - **Algorithm:** BPE
-- **Created:** 2026-12-28 09:18:47
+- **Created:** 2026-12-29 09:04:24
 - **File:** `vocab_bpe_80k.json`
 
 ## Special Tokens
